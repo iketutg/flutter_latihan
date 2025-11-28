@@ -1,8 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_latihan/animation/animation_main.dart';
 import 'package:flutter_latihan/full/form_login.dart';
 
 void main() {
-  runApp(const MyApp());
+  runApp(const AnimationHome());
 }
 
 class MyApp extends StatelessWidget {
